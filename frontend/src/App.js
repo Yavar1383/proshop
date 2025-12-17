@@ -1,6 +1,6 @@
 const App = () =>{
   return(
-    <h2>Welcome To ProShop</h2>
+    <h2>Welcome To ProShops</h2>
   )
 }
 export default App
